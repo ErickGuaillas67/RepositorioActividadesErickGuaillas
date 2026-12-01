@@ -4,14 +4,14 @@ export default function App() {
   return (
 
     <View>
-      <Text>EDUAPP</Text>
-      <Text>Menu Principal</Text>
-      <Button title="Mis cursos"
-      onPress={() => Alert.alert('Cursos', 'Aqui estaran tus cursos')}/>
-       <Button title="Mis Tareas"
-      onPress={() => Alert.alert('Tareas', 'Aqui estaran tus tareas')}/>
-       <Button title="Perfil"
-      onPress={() => Alert.alert('Perfil', 'Aqui estaran tu Perfil')}/>
+      <Text>UETS</Text>
+      <Text>Bienvenido a la web de la UETS</Text>
+      <Button title="Oferta Academica"
+      onPress={() => Alert.alert('Oferta', '10MO 9NO 8VO')}/>
+       <Button title="Horarios"
+      onPress={() => Alert.alert('Horarios', 'Aqui estaran tus horarios')}/>
+       <Button title="Contacto"
+      onPress={() => Alert.alert('Contacto', 'Telefono:067996954')}/>
   </View>
     
   );
