@@ -4,14 +4,14 @@ export default function App() {
   return (
 
     <View>
-      <Text>UETS</Text>
-      <Text>Bienvenido a la web de la UETS</Text>
-      <Button title="Oferta Academica"
-      onPress={() => Alert.alert('Oferta', '10MO 9NO 8VO')}/>
-       <Button title="Horarios"
-      onPress={() => Alert.alert('Horarios', 'Aqui estaran tus horarios')}/>
-       <Button title="Contacto"
-      onPress={() => Alert.alert('Contacto', 'Telefono:067996954')}/>
+      <Text>Mi agenda</Text>
+      <Text>Erick Guaillas</Text>
+      <Button title="Clases"
+      onPress={() => Alert.alert('Clases', 'Matematica, Programacion, Quimica')}/>
+       <Button title="Actividades"
+      onPress={() => Alert.alert('Actividades', 'Insumo1, Insumo2, Insumo3')}/>
+       <Button title="Recordatorios"
+      onPress={() => Alert.alert('Recordatorios', 'No hay recordaotrios')}/>
   </View>
     
   );
